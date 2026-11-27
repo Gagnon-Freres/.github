@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 236" width="620" height="236" role="img" aria-label="Intégrations — Les liens entre le site, le système de gestion et nos partenaires.">
+<title>Intégrations — Les liens entre le site, le système de gestion et nos partenaires.</title>
+
+<defs><clipPath id="c"><rect width="620" height="236" rx="18"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F2A2B"/><stop offset="1" stop-color="#1B1718"/></linearGradient></defs>
+<style>
+  .p{animation:p 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center}
+  .bar{animation:g 1s ease-out both;transform-box:fill-box;transform-origin:left}
+  @keyframes p{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.75);opacity:0}}
+  @keyframes g{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style>
+<g clip-path="url(#c)">
+  <rect width="620" height="236" fill="url(#bg)"/>
+  <circle cx="600" cy="246" r="110" fill="none" stroke="#E31B23" stroke-opacity=".14" stroke-width="20"/>
+  <rect class="bar" width="620" height="7" fill="#E31B23"/>
+  <circle class="p" cx="62" cy="62" r="26" fill="#E31B23"/>
+  <circle cx="62" cy="62" r="26" fill="#E31B23"/>
+  <g transform="translate(44,44) scale(1.5)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 005.7 0l3-3A4 4 0 0013 5.300l-1.2 1.2M14 10a4 4 0 00-5.7 0l-3 3A4 4 0 0011 18.700l1.2-1.2"/></g>
+  <text x="104" y="71" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#fff">Intégrations</text>
+  
+  <rect x="36" y="104" width="44" height="4" rx="2" fill="#E31B23"/>
+  <text x="36" y="140" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#CFCACB">Les liens entre le site, le système</text>
+<text x="36" y="167" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#CFCACB">de gestion et nos partenaires.</text>
+</g>
+<rect x=".75" y=".75" width="618.5" height="234.5" rx="18" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="1.5"/>
+</svg>
