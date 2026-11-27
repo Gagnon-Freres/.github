@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Saguenay-Qu%C3%A9bec-231F20?style=for-the-badge&labelColor=E31B23" alt="Saguenay, Québec">
 </p>
 
-<h3 align="center">Meubles, électroménagers, matelas et électronique.<br>Une entreprise du Saguenay, depuis 1904.</h3>
+<h3 align="center">Meubles, électroménagers et matelas.<br>Une entreprise du Saguenay, depuis 1904.</h3>
 
 <p align="center">
   Ce compte GitHub regroupe le travail de l'<b>équipe TI de Gagnon Frères</b> :<br>
